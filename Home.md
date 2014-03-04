@@ -1,3 +1,9 @@
+## Project setup
+After cloning the project, the only thing You need to adapt is the execution of the build.xml file in subproject fstgen.
+
+![build.xml setup](http://s7.directupload.net/images/140304/cjrjuhch.png)
+
+
 ## Adding a new language
 To add a new language to the FH framework, the following steps have to be performed:
 
