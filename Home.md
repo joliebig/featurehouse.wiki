@@ -5,7 +5,7 @@ After cloning the project, the only thing You need to adapt is the execution of 
 
 ![build.xml setup](http://s7.directupload.net/images/140304/cjrjuhch.png)
 
-There are a couple of run scripts in fstcomp and fstmerge for convience.
+There are a couple of run scripts in [fstcomp](https://github.com/joliebig/featurehouse/tree/master/fstcomp/run_configurations) and [fstmerge](https://github.com/joliebig/featurehouse/tree/master/fstmerge/run_configurations) for convience.
 
 
 ## Adding a new language
