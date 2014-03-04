@@ -1,0 +1,8 @@
+## Adding a new language
+To add a new language to the FH framework, the following steps have to be performed:
+
+1. Add an appropriate grammar (JavaCC) to the fstgen subproject (folder test). If You start with a new fresh grammar, there is a large number of examples already available ([Java](https://github.com/joliebig/featurehouse/blob/master/fstgen/test/java15_fst.gcide), [C](https://github.com/joliebig/featurehouse/blob/master/fstgen/test/capprox_fst.gcide), [Haskell](https://github.com/joliebig/featurehouse/blob/master/fstgen/test/haskell_fst.gcide), ...). 
+2. To generate a parser from the grammar specification, extend the ant [build.xml](https://github.com/joliebig/featurehouse/blob/master/fstgen/test/build.xml) script with a new build target. The best way is to copy and edit one of the existing rules. Afterwards select the new build target from the context menu and run ant. To simplify grammar development, each grammar usually comes with a test (as part of the build process using ant or in the form of dedicated JUnit tests). We encourage developers of new languages to the FH framework to add test cases for the generated parsers. They will be checked automatically as part of continuous integration (see [travis-ci](https://travis-ci.org/joliebig/featurehouse) website).
+3. Within the fstcomp (for language composition) and the fstmerge (for language merging), You need to add builder and printer classes for the new language. Finnally, You need to register the new language in the [FSTGenProcessor](https://github.com/joliebig/featurehouse/blob/master/fstcomp/composer/FSTGenProcessor.java) class.
+
+Good luck. In case of problems contact someone of us.
