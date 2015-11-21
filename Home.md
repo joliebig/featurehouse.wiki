@@ -1,5 +1,5 @@
 ## Project setup
-FeatureHouse's (FH) examples and case studies are in separate git reposories. To get them also, run `git submodule init` and `git submodule update`.
+FeatureHouse's (FH) examples and case studies are in separate git repository. To get them also, run `git submodule init` and `git submodule update`.
 
 After cloning the project, the only thing You need to adapt is the execution of the build.xml file in subproject fstgen.
 
